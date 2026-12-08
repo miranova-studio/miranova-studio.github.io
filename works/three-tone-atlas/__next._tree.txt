@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/1n48_d76_vwyy.css","style"]
+:HL["/_next/static/chunks/16-73ksrl-oj7.css","style"]
+:HL["/_next/static/media/8051309048e3a0e3-s.p.0acrin-4jofzd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/0jnyefhkxu3sb.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"three-tone-atlas","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"works","h":131168,"c":"$Q2"}]]
+0:{"b":"vj51Cy3C7klqTtCg0dcIf","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
